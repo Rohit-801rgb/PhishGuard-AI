@@ -1,0 +1,54 @@
+PHISHGUARD AI - URL MODEL EVALUATION REPORT
+==================================================
+
+Model: Random Forest Classifier
+Dataset: PhiUSIIL Phishing URL Dataset
+Train-Test Split: Domain-separated (StratifiedGroupKFold)
+
+Training Samples: 188636
+Testing Samples: 47159
+Training Domains: 140411
+Testing Domains: 35098
+Domain Overlap: 0
+
+Accuracy: 99.08%
+
+CLASSIFICATION REPORT
+--------------------------------------------------
+              precision    recall  f1-score   support
+
+    Phishing       1.00      0.98      0.99     20189
+  Legitimate       0.99      1.00      0.99     26970
+
+    accuracy                           0.99     47159
+   macro avg       0.99      0.99      0.99     47159
+weighted avg       0.99      0.99      0.99     47159
+
+
+CONFUSION MATRIX
+--------------------------------------------------
+[[19826   363]
+ [   69 26901]]
+
+METRICS SUMMARY
+--------------------------------------------------
+
+Phishing:
+Precision: 0.9965
+Recall: 0.9820
+F1-score: 0.9892
+
+Legitimate:
+Precision: 0.9867
+Recall: 0.9974
+F1-score: 0.9920
+
+macro avg:
+Precision: 0.9916
+Recall: 0.9897
+F1-score: 0.9906
+
+weighted avg:
+Precision: 0.9909
+Recall: 0.9908
+F1-score: 0.9908
