@@ -19,7 +19,8 @@ app.add_middleware(
     allow_origins=[
     "http://localhost:5173",
     "http://127.0.0.1:5173",
-    "https://phish-guard-14qg3uhgy-rohit-801rgbs-projects.vercel.app"
+    "https://phish-guard-14qg3uhgy-rohit-801rgbs-projects.vercel.app",
+    "https://phish-guard-ai-snowy.vercel.app"
 ],
     allow_credentials=True,
     allow_methods=["*"],
